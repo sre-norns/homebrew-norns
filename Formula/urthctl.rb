@@ -8,25 +8,25 @@ class Urthctl < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/sre-norns/urth/releases/download/v0.1.2/urthctl_v0.1.2_darwin_arm64.tar.gz"
-      sha256 "7d71d0ed2767749feae259b5c1bab2e05005531b148775cdbc9b2efe886739a2"
+      url "https://github.com/sre-norns/urth/releases/download/v0.1.3/urthctl_v0.1.3_darwin_arm64.tar.gz"
+      sha256 "79f2bf4ed5571796375e3f1ccad283bffe76b69461429a01c0c9c50fb65726d5"
     end
 
     on_intel do
-      url "https://github.com/sre-norns/urth/releases/download/v0.1.2/urthctl_v0.1.2_darwin_amd64.tar.gz"
-      sha256 "ea7a6facaa262f3de22eb3da2fe66a5492458310f11914f90fbd9ba85ba606be"
+      url "https://github.com/sre-norns/urth/releases/download/v0.1.3/urthctl_v0.1.3_darwin_amd64.tar.gz"
+      sha256 "6cd1585b0aeae62221f84823e5a769ac047a2c1b9c916358e574280a7af32d5e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sre-norns/urth/releases/download/v0.1.2/urthctl_v0.1.2_linux_arm64.tar.gz"
-      sha256 "da2cff032e2c54fa61a0c3b3713ed1b55e83cd17f272a22cc94c06120baa4d03"
+      url "https://github.com/sre-norns/urth/releases/download/v0.1.3/urthctl_v0.1.3_linux_arm64.tar.gz"
+      sha256 "92971ef596f9a19a406f48d4375713240c17a5e57001abb4d45edfc2f9a5e9cb"
     end
 
     on_intel do
-      url "https://github.com/sre-norns/urth/releases/download/v0.1.2/urthctl_v0.1.2_linux_amd64.tar.gz"
-      sha256 "c7430bc71d1150cc23ca74bf117ca9112353c8030dc29e27ae22f28e6f08538d"
+      url "https://github.com/sre-norns/urth/releases/download/v0.1.3/urthctl_v0.1.3_linux_amd64.tar.gz"
+      sha256 "7076bd0070d359edb3259ee53822884e1e76833419acd871c5b9f7d8acf68cfb"
     end
   end
 
